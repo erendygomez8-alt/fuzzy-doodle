@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<roblox version="4">
+  <External>null</External>
+  <External>nil</External>
+  <Item class="Workspace" referent="{3FA35A24-0AD7-4AE9-A47F-8D5C0C827AF4}">
+    <Properties><string name="Name">Workspace</string></Properties>
+    
+    <Item class="Part" referent="{B839F95B-F500-4232-83FF-687153EE77EC}">
+      <Properties>
+        <string name="Name">MapaDeGuerra</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>0</Y><Z>0</Z></CoordinateFrame>
+        <Vector3 name="size"><X>60</X><Y>2</Y><Z>60</Z></Vector3>
+        <Color3 name="Color"><R>0.27</R><G>0.29</G><B>0.27</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+
+    <Item class="Part" referent="{2EA14D30-8542-4A66-9C58-4536DEB019C4}">
+      <Properties>
+        <string name="Name">CalleRota</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>2.1</Y><Z>0</Z></CoordinateFrame>
+        <Vector3 name="size"><X>52</X><Y>0.25</Y><Z>12</Z></Vector3>
+        <Color3 name="Color"><R>0.22</R><G>0.22</G><B>0.21</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{2FFD4DAE-2C04-43A3-BFE1-04051E3066D0}">
+      <Properties>
+        <string name="Name">ZonaDeEscombros1</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-16</X><Y>2.8</Y><Z>-10</Z></CoordinateFrame>
+        <Vector3 name="size"><X>8</X><Y>1.2</Y><Z>5</Z></Vector3>
+        <Color3 name="Color"><R>0.35</R><G>0.32</G><B>0.28</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{A0DA2930-BFC9-46FB-A7C5-87323661C694}">
+      <Properties>
+        <string name="Name">ZonaDeEscombros2</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>15</X><Y>2.7</Y><Z>12</Z></CoordinateFrame>
+        <Vector3 name="size"><X>7</X><Y>1</Y><Z>6</Z></Vector3>
+        <Color3 name="Color"><R>0.42</R><G>0.39</G><B>0.33</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{B00F5C6D-8FC8-4D97-9367-CA9C70D5AC46}">
+      <Properties>
+        <string name="Name">BloqueDeConcreto1</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-5</X><Y>3.2</Y><Z>8</Z></CoordinateFrame>
+        <Vector3 name="size"><X>4</X><Y>2</Y><Z>3</Z></Vector3>
+        <Color3 name="Color"><R>0.45</R><G>0.44</G><B>0.4</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{09078A87-2B49-461C-A0B6-2D71937E2701}">
+      <Properties>
+        <string name="Name">BloqueDeConcreto2</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>6</X><Y>3</Y><Z>-9</Z></CoordinateFrame>
+        <Vector3 name="size"><X>3</X><Y>1.6</Y><Z>4</Z></Vector3>
+        <Color3 name="Color"><R>0.48</R><G>0.46</G><B>0.42</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{FBEAFD15-5AF6-458E-9566-F866007172FD}">
+      <Properties>
+        <string name="Name">BarricadaDecorativa</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>3.4</Y><Z>15</Z></CoordinateFrame>
+        <Vector3 name="size"><X>12</X><Y>2.5</Y><Z>1.2</Z></Vector3>
+        <Color3 name="Color"><R>0.45</R><G>0.3</G><B>0.2</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{027A4D70-9A99-4002-AB8B-ADB3CE2F0552}">
+      <Properties>
+        <string name="Name">EdificioDañado1</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-19</X><Y>8.0</Y><Z>-16</Z></CoordinateFrame>
+        <Vector3 name="size"><X>10</X><Y>12</Y><Z>9</Z></Vector3>
+        <Color3 name="Color"><R>0.43</R><G>0.42</G><B>0.39</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{4E8E9CE4-3095-47B7-8BEB-4FFAB4FEAAF0}">
+      <Properties>
+        <string name="Name">TechoRoto1</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-17</X><Y>14.6</Y><Z>-17</Z></CoordinateFrame>
+        <Vector3 name="size"><X>5.5</X><Y>1.2</Y><Z>5.8500000000000005</Z></Vector3>
+        <Color3 name="Color"><R>0.27</R><G>0.27</G><B>0.26</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{02F5FE92-5410-46B0-9135-F824DBF89693}">
+      <Properties>
+        <string name="Name">Ventana1A</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-19</X><Y>5</Y><Z>-20.58</Z></CoordinateFrame>
+        <Vector3 name="size"><X>2</X><Y>2</Y><Z>0.15</Z></Vector3>
+        <Color3 name="Color"><R>0.12</R><G>0.14</G><B>0.15</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{E1CC8DD1-2A0C-4357-BEE4-A64BD82DB6ED}">
+      <Properties>
+        <string name="Name">Ventana1B</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-16</X><Y>5</Y><Z>-20.58</Z></CoordinateFrame>
+        <Vector3 name="size"><X>2</X><Y>2</Y><Z>0.15</Z></Vector3>
+        <Color3 name="Color"><R>0.12</R><G>0.14</G><B>0.15</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{5731F7A3-598F-477A-BA52-CB300B4C278B}">
+      <Properties>
+        <string name="Name">EdificioDañado2</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>18</X><Y>7.0</Y><Z>-15</Z></CoordinateFrame>
+        <Vector3 name="size"><X>11</X><Y>10</Y><Z>10</Z></Vector3>
+        <Color3 name="Color"><R>0.38</R><G>0.4</G><B>0.42</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{3CA14ECF-E656-4DD5-A32D-3C8EABE403F1}">
+      <Properties>
+        <string name="Name">TechoRoto2</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>20</X><Y>12.6</Y><Z>-16</Z></CoordinateFrame>
+        <Vector3 name="size"><X>6.050000000000001</X><Y>1.2</Y><Z>6.5</Z></Vector3>
+        <Color3 name="Color"><R>0.27</R><G>0.27</G><B>0.26</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{0446FD5A-1B5E-4A78-ABE6-6AC9C7745206}">
+      <Properties>
+        <string name="Name">Ventana2A</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>18</X><Y>5</Y><Z>-20.08</Z></CoordinateFrame>
+        <Vector3 name="size"><X>2</X><Y>2</Y><Z>0.15</Z></Vector3>
+        <Color3 name="Color"><R>0.12</R><G>0.14</G><B>0.15</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{54E0351D-4873-4E0E-B32D-44A7DD8CD6B4}">
+      <Properties>
+        <string name="Name">Ventana2B</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>21</X><Y>5</Y><Z>-20.08</Z></CoordinateFrame>
+        <Vector3 name="size"><X>2</X><Y>2</Y><Z>0.15</Z></Vector3>
+        <Color3 name="Color"><R>0.12</R><G>0.14</G><B>0.15</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{EF1794AB-31F9-4DC9-B26D-9143CB96B46B}">
+      <Properties>
+        <string name="Name">EdificioDañado3</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-20</X><Y>7.5</Y><Z>15</Z></CoordinateFrame>
+        <Vector3 name="size"><X>9</X><Y>11</Y><Z>8</Z></Vector3>
+        <Color3 name="Color"><R>0.48</R><G>0.43</G><B>0.36</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{5A4C1805-2387-4C08-B969-4051C13A7FFC}">
+      <Properties>
+        <string name="Name">TechoRoto3</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-18</X><Y>13.6</Y><Z>14</Z></CoordinateFrame>
+        <Vector3 name="size"><X>4.95</X><Y>1.2</Y><Z>5.2</Z></Vector3>
+        <Color3 name="Color"><R>0.27</R><G>0.27</G><B>0.26</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{09B11FD9-ED32-437B-958F-51720686B38D}">
+      <Properties>
+        <string name="Name">Ventana3A</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-20</X><Y>5</Y><Z>10.92</Z></CoordinateFrame>
+        <Vector3 name="size"><X>2</X><Y>2</Y><Z>0.15</Z></Vector3>
+        <Color3 name="Color"><R>0.12</R><G>0.14</G><B>0.15</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{6BB53A4E-8971-4832-A138-1F5F0EC6AA5F}">
+      <Properties>
+        <string name="Name">Ventana3B</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-17</X><Y>5</Y><Z>10.92</Z></CoordinateFrame>
+        <Vector3 name="size"><X>2</X><Y>2</Y><Z>0.15</Z></Vector3>
+        <Color3 name="Color"><R>0.12</R><G>0.14</G><B>0.15</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{76BEA24E-DE05-4E2F-9F2F-4612BDFD4B38}">
+      <Properties>
+        <string name="Name">EdificioDañado4</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>20</X><Y>8.0</Y><Z>16</Z></CoordinateFrame>
+        <Vector3 name="size"><X>12</X><Y>12</Y><Z>9</Z></Vector3>
+        <Color3 name="Color"><R>0.39</R><G>0.38</G><B>0.36</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{34E73FB3-FEFF-455E-BB5E-0A243421401A}">
+      <Properties>
+        <string name="Name">TechoRoto4</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>22</X><Y>14.6</Y><Z>15</Z></CoordinateFrame>
+        <Vector3 name="size"><X>6.6000000000000005</X><Y>1.2</Y><Z>5.8500000000000005</Z></Vector3>
+        <Color3 name="Color"><R>0.27</R><G>0.27</G><B>0.26</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{71CD8E4E-F368-4F38-951A-ED47C7F75078}">
+      <Properties>
+        <string name="Name">Ventana4A</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>20</X><Y>5</Y><Z>11.42</Z></CoordinateFrame>
+        <Vector3 name="size"><X>2</X><Y>2</Y><Z>0.15</Z></Vector3>
+        <Color3 name="Color"><R>0.12</R><G>0.14</G><B>0.15</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{F47A3D23-0328-4EA0-B6F1-2CF411B8A2B0}">
+      <Properties>
+        <string name="Name">Ventana4B</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>23</X><Y>5</Y><Z>11.42</Z></CoordinateFrame>
+        <Vector3 name="size"><X>2</X><Y>2</Y><Z>0.15</Z></Vector3>
+        <Color3 name="Color"><R>0.12</R><G>0.14</G><B>0.15</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{00A6E994-7A43-4C03-AD0C-6C155623509D}">
+      <Properties>
+        <string name="Name">LetreroCaido</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-7</X><Y>3.2</Y><Z>-18</Z></CoordinateFrame>
+        <Vector3 name="size"><X>6</X><Y>0.35</Y><Z>1.2</Z></Vector3>
+        <Color3 name="Color"><R>0.3</R><G>0.25</G><B>0.18</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{4ECF7378-C9F2-46B6-99CE-E8216E3EB565}">
+      <Properties>
+        <string name="Name">PosteDoblado</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>8</X><Y>5</Y><Z>18</Z></CoordinateFrame>
+        <Vector3 name="size"><X>0.5</X><Y>6</Y><Z>0.5</Z></Vector3>
+        <Color3 name="Color"><R>0.18</R><G>0.18</G><B>0.17</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{2BC348BD-771A-482F-A9C8-A325B6E3DA4E}">
+      <Properties>
+        <string name="Name">AutoAbandonadoCarroceria</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>5</X><Y>3.2</Y><Z>2</Z></CoordinateFrame>
+        <Vector3 name="size"><X>7</X><Y>1.6</Y><Z>3.2</Z></Vector3>
+        <Color3 name="Color"><R>0.25</R><G>0.28</G><B>0.29</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{C46C5B6E-D6ED-461E-8A8D-ED899D46D794}">
+      <Properties>
+        <string name="Name">AutoAbandonadoTecho</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>5</X><Y>4.2</Y><Z>2</Z></CoordinateFrame>
+        <Vector3 name="size"><X>3.5</X><Y>1</Y><Z>3</Z></Vector3>
+        <Color3 name="Color"><R>0.2</R><G>0.22</G><B>0.23</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{BFD29B46-1BCD-477A-8898-A8691AEB4D05}">
+      <Properties>
+        <string name="Name">MuroDerrumbado</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-2</X><Y>3.3</Y><Z>-2</Z></CoordinateFrame>
+        <Vector3 name="size"><X>8</X><Y>2.2</Y><Z>1</Z></Vector3>
+        <Color3 name="Color"><R>0.46</R><G>0.43</G><B>0.38</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{5EF1217F-65FB-4557-8A82-1DDF6F233E08}">
+      <Properties>
+        <string name="Name">PiezaDeMuroCaida</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>-5</X><Y>2.8</Y><Z>-4</Z></CoordinateFrame>
+        <Vector3 name="size"><X>4</X><Y>1</Y><Z>2</Z></Vector3>
+        <Color3 name="Color"><R>0.5</R><G>0.47</G><B>0.41</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="{E3C9A6FF-DA5B-4422-A456-421E16AD3421}">
+      <Properties>
+        <string name="Name">PuntoDeAparicion</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">true</bool>
+        <CoordinateFrame name="CFrame"><X>0</X><Y>2.7</Y><Z>22</Z></CoordinateFrame>
+        <Vector3 name="size"><X>5</X><Y>0.5</Y><Z>5</Z></Vector3>
+        <Color3 name="Color"><R>0.1</R><G>0.65</G><B>0.2</B></Color3>
+        <token name="Material">256</token>
+        <float name="Transparency">0</float>
+      </Properties>
+    </Item>
+    </Item>
+  </Item>
+</roblox>
